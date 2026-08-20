@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxepto.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/zepto-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/zepto-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/zepto-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/zepto-clone/#features)
 
-**MXEpto** is a production-ready, white-label Zepto clone: a complete quick-commerce grocery platform with customer, store-ops, and picker apps — delivered with **100% source code ownership** in **6 working days**.
+**mxepto** is a production-ready, white-label Zepto clone: a complete quick-commerce grocery platform with customer, store-ops, and picker apps — delivered with **100% source code ownership** in **6 working days**.
 
 > 🛒 **See it running before you talk to anyone.** Live customer app, store ops console, picker app, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/zepto-clone#demo). No sales call required.
 
@@ -73,7 +73,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/zepto-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/zepto-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -82,10 +82,12 @@ Custom quick-commerce platforms run $80k–$350k and 5–10 months. A proven whi
 ## 📚 Resources
 
 - 📖 [Zepto Clone — Full Solution Page](https://miracuves.com/zepto-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Grocery Delivery App Cost in 2026?](https://miracuves.com/zepto-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Zepto Clone Script in 2026](https://miracuves.com/zepto-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Dark Stores Beat Hyperlocal Warehouses](https://miracuves.com/zepto-clone/blog/) lessons from Blinkit & Zepto
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/zepto-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Grocery Delivery App Cost in 2026?](https://miracuves.com/zepto-clone#features) pricing breakdown & what's included
+- 📝 [Best Zepto Clone Script in 2026](https://miracuves.com/zepto-clone#features) features, pricing & launch guide
+- 🧠 [Why Dark Stores Beat Hyperlocal Warehouses](https://miracuves.com/zepto-clone#features) lessons from Blinkit & Zepto
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/zepto-clone#faq) every claim we make, verified
+- 💻 [Zepto Clone — Technical Stack](https://miracuves.com/zepto-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Zepto Clone — How It Works / User Flow](https://miracuves.com/zepto-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -97,7 +99,7 @@ Custom quick-commerce platforms run $80k–$350k and 5–10 months. A proven whi
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/zepto-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/zepto-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: zepto clone, zepto clone script, grocery delivery app development, quick commerce, white label grocery, dark store, Flutter grocery app, Node.js grocery platform*
 
@@ -108,7 +110,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Zepto Clone
-{MX_NAME}         MXEpto
+{MX_NAME}         mxepto
 {CATEGORY}        Quick-Commerce Grocery Delivery Platform
 {DEMO_WEB}        mxepto.mimeld.com
 {PRICE}           $2,899
