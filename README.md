@@ -1,31 +1,47 @@
-# Sub-10-Minute Creator Merch & Fast Delivery Pipeline Architecture & Institutional Blueprint
+# Zepto Clone by Miracuves
 
-Sovereign enterprise implementation and white-label reference architecture for **Sub-10-Minute Creator Merch & Fast Delivery Pipeline**.
+Zepto clone for an online grocery delivery app: branch inventory, reorder points, rider management, weight-based fees.
+
+**[See the live demo](https://miracuves.com/zepto-clone/#demo)** · **[Solution page](https://miracuves.com/zepto-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
+
+## Main features
+
+- Branch Inventory & Reorder Points
+- Branch Panel & Order Desk
+- Rider Management & Delivery App
+- Weight-Based Delivery Charges
+- Delivery Zones & Serviceable Areas
+- Home Screen, Search & Product Pages
+- Checkout & Payments
+- Live Order Tracking
+- Accounts, OTP Login & Addresses
+- History, Reviews & Rewards
+- Notifications, Chat & Languages
+- Admin Console & Reporting
+
+## Price
+
+**$2,499**, one-time, in USD.
+
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/zepto-clone/#pricing) always shows the current price.
+
+## What is included
+
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
+
+The full list is in [what's included](https://miracuves.com/zepto-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/zepto-clone/#faq).
+
+## About this repository
+
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
+
+## About Miracuves
+
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-## 🏛️ System Overview & Architectural Mandate
-
-Modern high-concurrency digital platforms require sovereign infrastructure that eliminates 30% App Store fees and 20% marketplace take-rates:
-
-- **100% Full Source Code Ownership:** Native iOS, Android, and Web applications deployed to your own private AWS/GCP cloud.
-- **Direct Merchant Routing:** Stripe Connect, Adyen, and crypto payment gateways routing funds directly to platform operators.
-- **High-Throughput Transcoding:** Hardware-accelerated HLS/DASH pipelines with edge CDN caching.
-
----
-
-### Database Schema Initializer (PostgreSQL 16)
-
-```sql
-CREATE TABLE sovereign_platform_ledger (
-    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-    account_id UUID NOT NULL,
-    gross_amount NUMERIC(12,2) NOT NULL,
-    platform_take_rate NUMERIC(4,2) DEFAULT 0.00,
-    settlement_status VARCHAR(20) DEFAULT 'settled',
-    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
-);
-```
-
----
-*Maintained by Miracuves Enterprise Solutions &bull; Verified via automated HTTP 200 telemetry*
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
